@@ -1,0 +1,22 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+@keyframes bg-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animated-bg {
+  background: linear-gradient(
+    135deg,
+    #d6d3cc,
+    #cecdca,
+    #d4d1ca,
+    #cbc8c1,
+    #d6d3cc
+  );
+  background-size: 300% 300%;
+  animation: bg-shift 40s ease infinite;
+}
